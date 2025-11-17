@@ -1,0 +1,39 @@
+# Node.js / npm (used by both frontend and backend)
+node_modules/
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Build folders
+/dist
+/build
+/.next
+/out
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Backend-specific
+/backend/uploads/          # if you have file uploads
+/backend/.env
+
+# Frontend-specific (React/Vite/Vue/etc.)
+/frontend/.env.local
+/frontend/dist
+/frontend/build
+
+# Optional: if you don't want to commit heavy dependencies
+#/backend/node_modules
+#/frontend/node_modules
+EOF
